@@ -1,13 +1,13 @@
-# 🧮 Contador em JavaScript
+#  Contador em JavaScript
 
 Projeto simples de contador feito com HTML, CSS e JavaScript.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 - Incrementar
 - Decrementar
 - Resetar
 
-## 🛠️ Tecnologias
+##  Tecnologias
 - HTML
 - CSS
 - JavaScript
@@ -16,5 +16,5 @@ Projeto simples de contador feito com HTML, CSS e JavaScript.
 
 ![Preview do projeto](assets/preview.png)
 
-## 📌 Autor
+##  Autor
 Lucas Gabriel
